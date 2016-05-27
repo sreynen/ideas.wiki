@@ -1,1 +1,1 @@
-Home is where the heart is, so your real home's in your chest.
+Home is where the [heart](Heart) is, so your real home's in your chest.
