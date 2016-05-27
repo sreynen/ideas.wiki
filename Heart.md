@@ -1,5 +1,3 @@
-# Heart
-
 I believe that the heart will go on. [1]
 
 ## References
