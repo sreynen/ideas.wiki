@@ -1,4 +1,4 @@
-I believe that the heart will go on. [1]
+I believe that the heart [[will]] go on. [1]
 
 ## References
 
